@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>内容入口</title>
+
+<style>
+body {
+    background-color: #0d0d0d;
+    color: #ffcc00;
+    font-family: "Arial", sans-serif;
+    text-align: center;
+    padding-top: 70px;
+    transition: all 0.6s ease;
+}
+
+.fake a {
+    display: block;
+    margin: 22px auto;
+    width: 280px;
+    padding: 16px;
+    background: linear-gradient(45deg, #ffd700, #ff8c00);
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.fake a:hover {
+    opacity: 0.85;
+}
+
+#warning {
+    display: none;
+    color: #ffffff;
+    padding: 40px 20px;
+}
+
+#warning h1 {
+    color: #00ff99;
+    font-size: 34px;
+}
+
+#warning p {
+    font-size: 18px;
+    margin: 15px 0;
+    line-height: 1.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="fake">
+    <h2>🔥 高能内容入口 🔥</h2>
+    <a href=" " onclick="antiFraud()">▶ 热门推荐专区</a >
+    <a href="#" onclick="antiFraud()">▶ 私密精选入口</a >
+    <a href="#" onclick="antiFraud()">▶ 深夜内容合集</a >
+</div>
+
+<div id="warning">
+    <h1>⚠️ 反诈骗提醒</h1>
+    <p>你刚才差点被诱导点击不明链接。</p >
+    <p>现实中，这类页面常被用于：</p >
+    <p>❌ 钓鱼网站<br>
+       ❌ 诈骗跳转<br>
+       ❌ 恶意软件传播</p >
+
+    <p style="margin-top:25px;font-size:22px;color:#ffd700;">
+        🙏 好人一生平安 🙏
+    </p >
+
+    <p style="margin-top:20px;font-size:16px;color:#aaa;">
+        提醒：不明链接不点击，不明页面不输入信息
+    </p >
+</div>
+
+<script>
+function antiFraud() {
+    document.querySelector(".fake").style.display = "none";
+    document.body.style.backgroundColor = "#111";
+    document.getElementById("warning").style.display = "block";
+}
+</script>
+
+</body>
+</html>
